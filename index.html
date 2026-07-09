@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rooj Maharjan — Data Analyst portfolio. Data science, analytics, and visualization." />
+  <title>Rooj Maharjan | Data Analyst</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>RM<span class="logo-bracket">/&gt;</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link nav-link--cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home -->
+    <section id="home" class="hero section">
+      <div class="hero-bg">
+        <div class="hero-orb hero-orb--1"></div>
+        <div class="hero-orb hero-orb--2"></div>
+        <div class="hero-grid"></div>
+      </div>
+      <div class="container hero-content">
+        <div class="hero-text reveal">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title">
+            <span class="hero-name">Rooj Maharjan</span>
+          </h1>
+          <p class="hero-role">
+            <span class="typed-text" id="typedText"></span>
+            <span class="typed-cursor">|</span>
+          </p>
+          <p class="hero-description">
+            I transform raw data into meaningful insights — blending statistical rigor,
+            Python-powered analytics, and compelling visual storytelling to drive smarter
+            decisions. From predictive modeling to e-commerce intelligence, I build solutions
+            that turn complexity into clarity.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-outline">Get In Touch</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-number" data-count="3">0</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-count="4">0</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-count="94">0</span>
+              <span class="stat-suffix">%</span>
+              <span class="stat-label">Best F1-Score</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual reveal reveal-delay-2">
+          <div class="hero-card">
+            <div class="hero-card-header">
+              <span class="dot dot--red"></span>
+              <span class="dot dot--yellow"></span>
+              <span class="dot dot--green"></span>
+            </div>
+            <pre class="hero-code"><code><span class="code-keyword">const</span> analyst = {
+  name: <span class="code-string">"Rooj Maharjan"</span>,
+  role: <span class="code-string">"Data Analyst"</span>,
+  skills: [<span class="code-string">"Python"</span>, <span class="code-string">"SQL"</span>, <span class="code-string">"ML"</span>],
+  passion: <span class="code-string">"Turning data into impact"</span>,
+  location: <span class="code-string">"Patan, Lalitpur"</span>
+};</code></pre>
+          </div>
+          <div class="hero-badge">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>Available for opportunities</span>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to about">
+        <span class="scroll-text">Explore</span>
+        <div class="scroll-arrow"></div>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Crafting Stories From Data</h2>
+          <p class="section-subtitle">
+            A passionate analyst who believes every dataset has a story waiting to be told.
+          </p>
+        </div>
+        <div class="about-grid">
+          <div class="about-image reveal reveal-delay-1">
+            <div class="about-image-frame">
+              <div class="about-avatar">
+                <span>RM</span>
+              </div>
+              <div class="about-image-decoration"></div>
+            </div>
+            <div class="about-floating-card about-floating-card--1">
+              <span class="floating-icon">📊</span>
+              <div>
+                <strong>Data Mining</strong>
+                <small>Pattern discovery</small>
+              </div>
+            </div>
+            <div class="about-floating-card about-floating-card--2">
+              <span class="floating-icon">🐍</span>
+              <div>
+                <strong>Python</strong>
+                <small>ML &amp; Analytics</small>
+              </div>
+            </div>
+          </div>
+          <div class="about-content reveal reveal-delay-2">
+            <p class="about-lead">
+              I'm <strong>Rooj Maharjan</strong>, a results-driven Data Analyst with a strong
+              foundation in data entry, management, and analytical problem-solving. My journey
+              began as a meticulous freelancer converting handwritten records into structured
+              digital formats — an experience that sharpened my eye for detail and taught me
+              that great analysis starts with clean, reliable data.
+            </p>
+            <p>
+              Today, I specialize in visual data representation, statistical analysis, and
+              predictive modeling. Whether it's uncovering co-purchase patterns in e-commerce,
+              forecasting crop yields for agricultural planning, or building machine learning
+              models that achieve 94% F1-scores on telecom datasets — I bring the same
+              precision and curiosity to every project.
+            </p>
+            <p>
+              Currently pursuing my <strong>Bachelor of Science in Computer Science (Hons) —
+              Data Science</strong> at Taylor's University, I'm constantly expanding my toolkit
+              at the intersection of computer science and real-world analytics. I thrive in
+              collaborative environments where data-driven decisions make a tangible difference.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight">
+                <div class="highlight-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+                </div>
+                <div>
+                  <h4>Analytics First</h4>
+                  <p>Statistical rigor meets practical business insight</p>
+                </div>
+              </div>
+              <div class="highlight">
+                <div class="highlight-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                </div>
+                <div>
+                  <h4>Detail Oriented</h4>
+                  <p>500+ documents digitized with high accuracy</p>
+                </div>
+              </div>
+              <div class="highlight">
+                <div class="highlight-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <div>
+                  <h4>Collaborative</h4>
+                  <p>Tutor &amp; team player who lifts others up</p>
+                </div>
+              </div>
+            </div>
+            <a href="#skills" class="btn btn-primary about-cta">Discover My Skills</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Skills</span>
+          <h2 class="section-title">Tools &amp; Expertise</h2>
+          <p class="section-subtitle">The technologies and methodologies I use to extract value from data.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card reveal reveal-delay-1">
+            <div class="skill-icon">🐍</div>
+            <h3>Python</h3>
+            <p>Scikit-learn, Pandas, NumPy for ML pipelines and data processing</p>
+            <div class="skill-bar"><div class="skill-progress" data-progress="90"></div></div>
+          </div>
+          <div class="skill-card reveal reveal-delay-2">
+            <div class="skill-icon">🗄️</div>
+            <h3>SQL</h3>
+            <p>Querying, filtering, and structuring relational datasets</p>
+            <div class="skill-bar"><div class="skill-progress" data-progress="85"></div></div>
+          </div>
+          <div class="skill-card reveal reveal-delay-3">
+            <div class="skill-icon">📈</div>
+            <h3>Statistical Analysis</h3>
+            <p>Hypothesis testing, trend analysis, and predictive modeling</p>
+            <div class="skill-bar"><div class="skill-progress" data-progress="88"></div></div>
+          </div>
+          <div class="skill-card reveal reveal-delay-1">
+            <div class="skill-icon">⛏️</div>
+            <h3>Data Mining</h3>
+            <p>Pattern discovery, association rules, and basket analysis</p>
+            <div class="skill-bar"><div class="skill-progress" data-progress="87"></div></div>
+          </div>
+          <div class="skill-card reveal reveal-delay-2">
+            <div class="skill-icon">📊</div>
+            <h3>Visual Data Representation</h3>
+            <p>Compelling charts and dashboards that tell clear stories</p>
+            <div class="skill-bar"><div class="skill-progress" data-progress="92"></div></div>
+          </div>
+          <div class="skill-card reveal reveal-delay-3">
+            <div class="skill-icon">🔍</div>
+            <h3>Data Filtering</h3>
+            <p>Cleaning, transforming, and preparing raw data for analysis</p>
+            <div class="skill-bar"><div class="skill-progress" data-progress="90"></div></div>
+          </div>
+        </div>
+        <div class="skills-tags reveal">
+          <span class="tag">Pandas</span>
+          <span class="tag">NumPy</span>
+          <span class="tag">Scikit-learn</span>
+          <span class="tag">Excel</span>
+          <span class="tag">Data Visualization</span>
+          <span class="tag">Predictive Analytics</span>
+          <span class="tag">Machine Learning</span>
+          <span class="tag">ETL</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Projects</span>
+          <h2 class="section-title">Featured Work</h2>
+          <p class="section-subtitle">Real-world analytics projects that demonstrate impact and technical depth.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card reveal reveal-delay-1">
+            <div class="project-number">01</div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">ML</span>
+                <span class="tag">Scikit-learn</span>
+              </div>
+              <h3>Telecom Customer Churn Prediction</h3>
+              <p>
+                Built a predictive model using Python (Scikit-learn, Pandas, NumPy) on a
+                telecom dataset with 7,000+ customer records. Achieved <strong>93% recall</strong>
+                and <strong>94% F1-score</strong>, enabling proactive retention strategies.
+              </p>
+              <div class="project-metrics">
+                <div class="metric">
+                  <span class="metric-value">7K+</span>
+                  <span class="metric-label">Records</span>
+                </div>
+                <div class="metric">
+                  <span class="metric-value">94%</span>
+                  <span class="metric-label">F1-Score</span>
+                </div>
+                <div class="metric">
+                  <span class="metric-value">93%</span>
+                  <span class="metric-label">Recall</span>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal reveal-delay-2">
+            <div class="project-number">02</div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="tag">Basket Analysis</span>
+                <span class="tag">E-commerce</span>
+              </div>
+              <h3>E-commerce Basket Analysis</h3>
+              <p>
+                Analyzed transaction data to identify frequently co-purchased items using
+                association rule mining. Delivered actionable product placement recommendations
+                to optimize cross-selling and improve the customer shopping experience.
+              </p>
+              <div class="project-metrics">
+                <div class="metric">
+                  <span class="metric-value">📦</span>
+                  <span class="metric-label">Co-purchase</span>
+                </div>
+                <div class="metric">
+                  <span class="metric-value">🛒</span>
+                  <span class="metric-label">E-commerce</span>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal reveal-delay-3">
+            <div class="project-number">03</div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="tag">Predictive Analytics</span>
+                <span class="tag">Agriculture</span>
+              </div>
+              <h3>Crop Yield Prediction — Nepal</h3>
+              <p>
+                Developed predictive analytics on historical crop yield data in Nepal,
+                identifying trends and projecting future yields. Supports agricultural
+                planning and food security decision-making at a regional level.
+              </p>
+              <div class="project-metrics">
+                <div class="metric">
+                  <span class="metric-value">🌾</span>
+                  <span class="metric-label">Agriculture</span>
+                </div>
+                <div class="metric">
+                  <span class="metric-value">📉</span>
+                  <span class="metric-label">Forecasting</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="experience section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Experience</span>
+          <h2 class="section-title">Professional Journey</h2>
+          <p class="section-subtitle">Hands-on experience building accuracy, efficiency, and impact.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item reveal reveal-delay-1">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2020 — 2024</span>
+              <h3>Data Entry Specialist</h3>
+              <p class="timeline-company">Freelance · Remote</p>
+              <ul>
+                <li>Converted 500+ handwritten and cursive text documents into clear, digital formats with high accuracy</li>
+                <li>Transcribed and organized information from PDF files into structured Excel spreadsheets</li>
+                <li>Managed multiple small-scale data projects under tight deadlines</li>
+                <li>Enhanced data accuracy and workflow efficiency across diverse client projects</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item reveal reveal-delay-2">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Freelance</span>
+              <h3>Tutor</h3>
+              <p class="timeline-company">Remote</p>
+              <ul>
+                <li>Supported students with homework assignments and exam preparation strategies</li>
+                <li>Developed strong communication and collaboration skills through one-on-one mentoring</li>
+                <li>Helped learners build confidence in computer science and analytical thinking</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="education section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Education</span>
+          <h2 class="section-title">Academic Background</h2>
+          <p class="section-subtitle">A foundation in computer science and data science.</p>
+        </div>
+        <div class="education-grid">
+          <div class="edu-card reveal reveal-delay-1">
+            <div class="edu-icon">🎓</div>
+            <span class="edu-date">2023 — 2027</span>
+            <h3>BSc Computer Science (Hons) — Data Science</h3>
+            <p class="edu-institution">Taylor's University</p>
+            <p>Specialized honours programme combining computer science fundamentals with advanced data science, machine learning, and statistical methods.</p>
+          </div>
+          <div class="edu-card reveal reveal-delay-2">
+            <div class="edu-icon">💻</div>
+            <span class="edu-date">2021 — 2023</span>
+            <h3>High School — Computer Science</h3>
+            <p class="edu-institution">Kathmandu Model College (KMC) · Balkumari, Lalitpur</p>
+            <p>NEB-affiliated programme with focus on computing, programming fundamentals, and analytical problem-solving.</p>
+          </div>
+          <div class="edu-card reveal reveal-delay-3">
+            <div class="edu-icon">📚</div>
+            <span class="edu-date">Earlier</span>
+            <h3>Basic Schooling</h3>
+            <p class="edu-institution">Bal Deeksha Sadan · Gwarko, Lalitpur</p>
+            <p>Foundational education that sparked curiosity in technology and structured learning.</p>
+          </div>
+          <div class="edu-card reveal reveal-delay-1">
+            <div class="edu-icon">🏛️</div>
+            <span class="edu-date">Management Studies</span>
+            <h3>Institute of International Management Science</h3>
+            <p class="edu-institution">IIMS · Naxal, Kathmandu</p>
+            <p>International management science education complementing technical analytical skills.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="certifications section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Certifications</span>
+          <h2 class="section-title">Learning &amp; Credentials</h2>
+          <p class="section-subtitle">Continuous growth through structured learning and academic achievements.</p>
+        </div>
+        <div class="cert-grid">
+          <div class="cert-card reveal reveal-delay-1">
+            <div class="cert-badge">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <h3>Data Science Honours Programme</h3>
+            <p class="cert-issuer">Taylor's University</p>
+            <p>Pursuing specialized BSc in Computer Science with Data Science honours — covering ML, statistics, and big data analytics.</p>
+            <span class="cert-status cert-status--progress">In Progress</span>
+          </div>
+          <div class="cert-card reveal reveal-delay-2">
+            <div class="cert-badge">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+            </div>
+            <h3>NEB High School — Computer Science</h3>
+            <p class="cert-issuer">Kathmandu Model College</p>
+            <p>Completed national secondary education with specialisation in computer science (2021–2023).</p>
+            <span class="cert-status cert-status--completed">Completed</span>
+          </div>
+          <div class="cert-card reveal reveal-delay-3">
+            <div class="cert-badge">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
+            <h3>Freelance Data Management</h3>
+            <p class="cert-issuer">Professional Experience</p>
+            <p>4+ years of hands-on data entry, transcription, and project management across 500+ document conversions.</p>
+            <span class="cert-status cert-status--completed">Verified</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Contact</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-subtitle">Have a project in mind or want to discuss data analytics? I'd love to hear from you.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal reveal-delay-1">
+            <div class="contact-card">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:roojmaharjan1@gmail.com">roojmaharjan1@gmail.com</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+9779860387508">+977 9860387508</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <span class="contact-label">Location</span>
+                  <span>Patan, Lalitpur, Nepal</span>
+                </div>
+              </div>
+            </div>
+            <p class="contact-note">
+              Whether you're looking for a data analyst, need help with a machine learning
+              project, or just want to connect — drop me a message and I'll get back to you
+              as soon as possible.
+            </p>
+          </div>
+          <form class="contact-form reveal reveal-delay-2" id="contactForm">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project inquiry" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <p class="form-success" id="formSuccess" hidden>Thank you! Your message has been noted. I'll be in touch soon.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 <strong>Rooj Maharjan</strong>. Crafted with passion for data.</p>
+      <a href="#home" class="footer-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
